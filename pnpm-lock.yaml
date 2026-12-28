@@ -187,7 +187,7 @@ importers:
     devDependencies:
       prettier:
         specifier: ^3.0.0
-        version: 3.10.1
+        version: 3.10.3
       renovate:
         specifier: ^44.0.0
         version: 44.227.4(supports-color@7.2.0)(typanion@3.14.0)
@@ -2038,8 +2038,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -2115,6 +2115,7 @@ packages:
   renovate@44.227.4:
     resolution: {integrity: sha512-+62GEWYQzXo/FEoGVBkDyZts25B1F9PlwaEiEe+eK71JS6i5A2zaEgEHavUNTn2wFYdP1zrPsyJAeyHm7UyGCA==}
     engines: {node: ^24.11.0 || ^26.13.0, pnpm: ^11.0.0}
+    deprecated: Renovate versions older than the latest major version are unsupported
     hasBin: true
 
   require-directory@2.1.1:
@@ -4732,7 +4733,7 @@ snapshots:
   picomatch@4.0.7:
     optional: true
 
-  prettier@3.10.1: {}
+  prettier@3.10.3: {}
 
   prettier@3.9.10: {}
 
